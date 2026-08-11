@@ -8,5 +8,5 @@ export default defineConfig({
     tailwindcss(),
   ],
 
-  base: "/surprise2/",
+  base: "/surprise/",
 });
